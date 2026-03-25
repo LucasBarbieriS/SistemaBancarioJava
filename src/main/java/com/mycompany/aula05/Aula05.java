@@ -85,13 +85,8 @@ public class Aula05 {
                     if (contaEncontrada != null) {
                         System.out.println("Conta encontrada!");
                         if (senhaCorreta(sc, contaEncontrada)) {
-                            System.out.println("\n=== INFORMACOES DA CONTA ===");
-                            System.out.println("Dono da Conta: " + contaEncontrada.getCliente().getNome());
-                            System.out.println("Numero da conta: " + contaEncontrada.getNumConta());
-                            System.out.println("Tipo: " + contaEncontrada.getTipo());
-                            System.out.println("Saldo Atual: R$ " + contaEncontrada.getSaldo());
-                            System.out.println("Status: " + (contaEncontrada.isStatus() ? "Ativa" : "Inativa"));
-                            System.out.println("============================\n");
+                            System.out.println(contaEncontrada);
+                            
                         } else {
                             System.out.println("Acesso bloqueado por segurança.");
                         }
